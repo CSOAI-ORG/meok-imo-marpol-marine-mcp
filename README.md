@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/meok-imo-marpol-marine-mcp -->
-[![MCP Scorecard: 90/100](https://img.shields.io/badge/proofof.ai-90%2F100-5b21b6)](https://proofof.ai/scorecard/meok-imo-marpol-marine-mcp.html)
 
 # meok-imo-marpol-marine-mcp
 
@@ -59,7 +58,6 @@ Marine is the premium vertical — single PSC detention costs more than a year o
 
 MIT (c) 2026 Nicholas Templeman / MEOK AI Labs · [haulage.app](https://haulage.app)
 
-
 ## Configuration
 
 Add to your `claude_desktop_config.json` (Claude Desktop) or your MCP client config:
@@ -83,7 +81,6 @@ Once configured, ask your assistant, for example:
 - "Use `check_marpol_annex_compliance` to …"
 - "Use `check_eu_ets_maritime` to …"
 - "Use `check_imo_ccc_carbon_intensity` to …"
-
 
 <!-- GEO-FOOTER:v1 -->
 
